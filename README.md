@@ -11,9 +11,43 @@
 
 **An internal operations dashboard for TI Clean Mobility (TICMPL) — tracking dealer performance, telematics-based battery health, SLA-tracked service cases, and warranty claims across Montra, Cellestial, and Rhino EV lines, with a safe AI layer powered by Google Gemini.**
 
-[Features](#-features) · [Tech Stack](#-tech-stack) · [Quick Start](#-quick-start) · [AI Architecture](#-ai-architecture--the-safety-design) · [Demo Accounts](#-demo-accounts) · [Project Structure](#-project-structure)
+[Screenshots](#-screenshots) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Quick Start](#-quick-start) · [AI Architecture](#-ai-architecture--the-safety-design) · [Demo Accounts](#-demo-accounts) · [Project Structure](#-project-structure)
 
 </div>
+
+---
+
+## 📸 Screenshots
+
+### 📊 Dashboard & Analytics
+<img src="screenshots/dashboard.png" width="100%" alt="Dashboard Overview" />
+
+### 🤖 Ask VoltPulse (AI-Assisted Operations)
+<img src="screenshots/ask_ai.png" width="100%" alt="Ask VoltPulse AI" />
+
+### 🏪 Dealer Performance & Scorecards
+<img src="screenshots/dealers.png" width="100%" alt="Dealers Scorecard" />
+
+<details>
+<summary><b>View More Screenshots (Fleet, Tickets, Claims, Digests, Login)</b></summary>
+<br/>
+
+#### 🔋 Fleet & Battery Health
+<img src="screenshots/fleet.png" width="100%" alt="Fleet Management" />
+
+#### 🎫 SLA-Tracked Service Tickets
+<img src="screenshots/tickets.png" width="100%" alt="Service Tickets" />
+
+#### 📋 Warranty Claims & AI Summary
+<img src="screenshots/warranty.png" width="100%" alt="Warranty Claims" />
+
+#### 📝 AI Weekly Digests (Drafting & Review)
+<img src="screenshots/digests.png" width="100%" alt="AI Weekly Digests" />
+
+#### 🔑 Authentication
+<img src="screenshots/login.png" width="100%" alt="Login Page" />
+
+</details>
 
 ---
 
